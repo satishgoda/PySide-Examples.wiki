@@ -1,3 +1,13 @@
+# Paths
+
+http://doc.qt.io/qt-4.8/qpainterpath.html
+
+http://doc.qt.io/qt-4.8/qpainterpathstroker.html
+
+
+http://doc.qt.io/qt-4.8/qgraphicspathitem.html
+
+
 # diagramscene
 
 ```python
